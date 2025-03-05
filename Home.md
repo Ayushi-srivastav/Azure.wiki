@@ -1,1 +1,1 @@
-Welcome to the Azure1 wiki!
+Welcome to the Azure wiki!
